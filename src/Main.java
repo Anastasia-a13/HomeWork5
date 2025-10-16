@@ -11,10 +11,10 @@ public class Main {
         }
         System.out.println("Задача №2");
         int clientOS2 = 1;
-        int clientDeviseYear = 2014;
-        if (clientOS2 == 0 && clientDeviseYear < 2015) {
+        int clientDeviceYear = 2014;
+        if (clientOS2 == 0 && clientDeviceYear < 2015) {
             System.out.println("Установите облегченную версию приложения для IOS по ссылке");
-        } else if (clientOS2 == 1 && clientDeviseYear < 2015) {
+        } else if (clientOS2 == 1 && clientDeviceYear < 2015) {
             System.out.println("Установите облегченную версию приложения для Android по ссылке");
         } else if (clientOS2 == 0) {
             System.out.println("Установите версию приложения для IOS по ссылке");
@@ -25,12 +25,10 @@ public class Main {
         }
         System.out.println("Задача №3");
         int year = 1989;
-        if (year > 1584) {
-            if ((year % 4 == 0 && year % 100 != 0) || year % 400 == 0) {
-                System.out.println(year + " год является високосным");
-            } else {
-                System.out.println(year + " год не является високосным");
-            }
+        if (year > 1584 && ((year % 4 == 0 && year % 100 != 0) || (year % 400 == 0))) {
+            System.out.println(year + " год является високосным");
+        } else if (year > 1584) {
+            System.out.println(year + " год не является високосным");
         } else {
             System.out.println("Год должен быть больше, чем 1584, в котором был введен високосный год");
         }
@@ -48,22 +46,6 @@ public class Main {
         }
         if (deliveryDays > 0) {
             System.out.println("Для доставки карты потребуется дней: " + deliveryDays);
-        } else {
-            System.out.println("Адрес вне зоны доставки, приносим свои извинения");
-        }
-//Другой вариант записи задачи - какой грамотнее применить, 1 или 2?
-        System.out.println("Задача №4");
-        int deliveryDistance2 = 57;
-        int deliveryDays2;
-        if (deliveryDistance2 < 20) {
-            deliveryDays2 = 1;
-            System.out.println("Для доставки карты потребуется дней: " + deliveryDays2);
-        } else if (deliveryDistance2 < 60) {
-            deliveryDays2 = 2;
-            System.out.println("Для доставки карты потребуется дней: " + deliveryDays2);
-        } else if (deliveryDistance2 < 100) {
-            deliveryDays2 = 3;
-            System.out.println("Для доставки карты потребуется дней: " + deliveryDays2);
         } else {
             System.out.println("Адрес вне зоны доставки, приносим свои извинения");
         }
